@@ -1,7 +1,7 @@
 # PRML Final PJ — Chess with Qwen3.5-0.8B
 
 复旦大学 PRML 2026 Final Project 选题 1：让 Qwen3.5-0.8B 学会下国际象棋（SFT）。
-本仓库包含完整模型权重、`player.py`、复现代码和实验报告。
+本仓库包含 `player.py`、复现代码、配置与实验报告；完整权重（`model.safetensors`）在 Release 附件和镜像里。
 
 ## 下载模型
 
